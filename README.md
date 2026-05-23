@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Sanqi
+📍 成都 · 数字游民
+💻 AI 原生住民 · 开源项目实践者
+✨ 专注AI科技内容分享，致力于帮助更多人**会用AI、用好AI**
 
-<!--
-**sanqi-cd/sanqi-cd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🧠 我的方向与理念
+- 深耕AI工具、提示词、AI工作流
+- 分享实用AI技巧、落地经验、开源项目
+- 希望用简单易懂的方式，降低AI使用门槛，赋能更多普通人
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌍 我的社交平台
+- 小红书：https://xhslink.com/m/9AtLD6pOVSi
+- 抖音：https://v.douyin.com/XQoGm0p6wvc/ 5@4.com 
+- 公众号：**三栖有话说**（微信搜索即可关注）
+
+### 📌 正在进行
+- 持续输出AI干货内容
+- 开发实用AI小工具 & 效率脚本
+- 搭建可落地的AI实践项目
+
+---
+💡 **GitHub 是我的AI知识库，持续更新，欢迎一起交流学习～**
